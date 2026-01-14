@@ -1,4 +1,3 @@
-# Week 4
 ### Remember
 - Reminder of John 8-14 Reading
 ---
